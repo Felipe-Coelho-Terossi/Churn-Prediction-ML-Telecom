@@ -1,0 +1,14 @@
+# Ambiente virtual
+.venv/
+
+# Dados brutos e processados (pesados para o GitHub)
+data/
+
+# Jupyter
+.ipynb_checkpoints/
+__pycache__/
+
+# Sistema
+.DS_Store
+*.pyc
+
